@@ -12,7 +12,7 @@ FILE_PATH = RAW_DIR / "metadata.xlsx"
 
 
 def generate_demo_data(n_samples=200):
-    print(f"🧪 正在生成 {n_samples} 条演示数据...")
+    print(f" 正在生成 {n_samples} 条演示数据...")
 
     np.random.seed(42)
 
@@ -20,7 +20,7 @@ def generate_demo_data(n_samples=200):
     data = {
         'Name': [f'Patient_{i:03d}' for i in range(n_samples)],
         'Sex': np.random.randint(0, 2, n_samples),
-        'Age': [f"{np.random.randint(18, 90)}岁" for _ in range(n_samples)],
+        'Age': [f"{np.random.randint(18, 90)}" for _ in range(n_samples)],
         'blood culture': np.random.randint(0, 2, n_samples)
     }
 

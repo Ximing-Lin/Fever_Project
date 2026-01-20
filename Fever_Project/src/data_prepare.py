@@ -261,7 +261,7 @@ def save_split_data(X_train, X_test, y_train_inf, y_test_inf, y_train_bac_ric, y
 
 # 运行入口
 if __name__ == "__main__":
-    print(f"🔄 正在读取数据: {RAW_DATA_PATH}")
+    print(f" 正在读取数据: {RAW_DATA_PATH}")
 
     # 检查文件是否存在
     if not RAW_DATA_PATH.exists():
